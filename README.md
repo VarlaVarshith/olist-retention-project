@@ -1,6 +1,6 @@
 # Olist Marketplace Retention Diagnostic & Growth Plan
 
-**Business question:** about 97% of Olist customers buy only once. What drives that, how much revenue is at stake, and what should the company test first?
+**Business question:** about 98% of Olist customers buy only once. What drives that, how much revenue is at stake, and what should the company test first?
 
 **Tools:** MySQL 8 (CTEs, window functions) · Python (pandas, statsmodels, scikit-learn) · Power BI (dashboard)
 **Data:** [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (~100k orders, 2016-2018, 9 tables)
