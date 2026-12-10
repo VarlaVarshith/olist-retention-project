@@ -5,6 +5,9 @@
 **Tools:** MySQL 8 (CTEs, window functions) · Python (pandas, statsmodels, scikit-learn) · Power BI (dashboard)
 **Data:** [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (~100k orders, 2016-2018, 9 tables)
 
+![Olist retention dashboard](dashboard.png)
+
+
 ## Key findings
 | | Result |
 |---|---|
